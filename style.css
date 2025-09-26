@@ -1,0 +1,28 @@
+h3{
+    color: red;
+}
+p{
+    width: 80px;
+    background-color: blue;
+    color: aliceblue;
+    padding: 10px;
+    margin: 10px;
+    border: 5px;
+    
+}
+h5{
+    align-items: center;
+}
+h2{
+    color: black;
+} 
+transform: tranlateX(-50%) teansform:translateY(-50%)
+body{
+    margin: o;
+    height: 100vh;
+    display:flex;
+    justify-content: center;
+}
+.center{
+    padding: 20px;
+}
